@@ -1,3 +1,5 @@
+
+@import './palette.scss';
 html,
 body {
   overflow-x: hidden; /* Prevent scroll on narrow devices */
@@ -5,4 +7,5 @@ body {
 
 body {
   padding-top: 56px;
+  background-color: $ghost-white;
 }
