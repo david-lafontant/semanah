@@ -40,7 +40,7 @@ gem "kamal", require: false
 gem "thruster", require: false
 
 # Use Active Storage variants [https://guides.rubyonrails.org/active_storage_overview.html#transforming-images]
-# gem "image_processing", "~> 1.2"
+gem "image_processing", "~> 1.2"
 
 group :development, :test do
   # See https://guides.rubyonrails.org/debugging_rails_applications.html#debugging-with-the-debug-gem
@@ -49,11 +49,22 @@ group :development, :test do
   # Static analysis for security vulnerabilities [https://brakemanscanner.org/]
   gem "brakeman", require: false
 
-  # Omakase Ruby styling [https://github.com/rails/rubocop-rails-omakase/]
+  gem "factory_bot_rails", "~> 6.5", ">= 6.5.1"
+
   gem "rubocop-rails-omakase", require: false
+
+  gem "rspec-rails", "~> 8.0", ">= 8.0.2"
 end
 
 group :development do
   # Use console on exceptions pages [https://github.com/rails/web-console]
   gem "web-console"
 end
+gem "aws-sdk-core", "~> 3.239", ">= 3.239.2"
+gem "aws-sdk-s3", "~> 1.206"
+gem "bootstrap-kaminari-views", "~> 0.0.5"
+gem "cancancan", "~> 3.6", ">= 3.6.1"
+gem "chartkick", "~> 5.2", ">= 5.2.1"
+gem "devise", "~> 4.9", ">= 4.9.4"
+gem "devise-bootstrap5", "~> 0.1.3"
+gem "devise_invitable", "~> 2.0", ">= 2.0.11"
