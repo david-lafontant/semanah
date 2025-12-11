@@ -20,7 +20,9 @@
   <body>
     <%= render "shared/navigation" %>
     <%= render "shared/flash" %>
-    <%= yield %>
+    <main class="container">
+      <%= yield %>
+    </main>
     <%= render "shared/footer" %>
   </body>
 </html>
